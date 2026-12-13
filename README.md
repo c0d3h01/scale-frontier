@@ -26,3 +26,6 @@ Run `tools/build-apk.sh`. It makes a debug signing key on first run and writes `
 To play in a browser instead, open `www/index.html`.
 
 All cases are real, public incidents. Northwind Cloud and its people are fictional.
+
+## Licence
+MIT, see `LICENSE`.
