@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Scale Frontier</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="cv"></canvas>
+
+  <div id="hud" hidden>
+    <div class="hl"><b id="hTitle"></b><span id="hWave" class="pill"></span></div>
+    <div class="hc"><span id="hCash" class="pill gold">$0</span><span id="hCore" class="pill core">Error budget 20</span></div>
+    <div class="hr"><button id="bHint" class="icon" aria-label="Hint">💡</button><button id="bSpeed" class="icon" aria-label="Speed">1×</button><button id="bPause" class="icon" aria-label="Pause">❚❚</button></div>
+  </div>
+  <div id="hMet"></div>
+  <div id="fc" hidden></div>
+  <div id="bossBar" hidden><span id="bossName"></span><div><i id="bossFill"></i></div></div>
+  <div id="dock" hidden>
+    <div id="dockDefs"></div>
+    <button id="bWave" class="btn go">▶ Send wave</button>
+  </div>
+  <div id="panel" class="float" hidden></div>
+  <div id="hintBox" class="float hint" hidden></div>
+  <div id="raoSay"></div>
+  <div id="toast"></div>
+
+  <section id="scr-title" class="scr on">
+    <div class="titlebox">
+      <div class="logo"><span class="g" data-t="SCALE">SCALE</span><span class="o g" data-t="FRONTIER">FRONTIER</span></div>
+      <p class="tag">You are the new on-call engineer at Northwind Cloud. Keep the system up through 70 real outages and scaling stories, from the Fail Whale to the CrowdStrike update.</p>
+      <div class="col">
+        <button class="btn big" id="bPlay">▶ Play</button>
+        <button class="btn gold" id="bResume" hidden>Resume</button>
+        <div class="two"><button class="btn" id="bDaily">Daily challenge</button><button class="btn" id="bEndless">Endless</button></div>
+        <div class="two"><button class="btn ghost" data-go="codex">Codex</button><button class="btn ghost" data-go="ach">Achievements</button></div>
+        <div class="two"><button class="btn ghost" data-go="stats">Stats</button><button class="btn ghost" data-go="settings">Settings</button></div>
+      </div>
+      <p class="foot" id="tStars"></p>
+    </div>
+    <canvas id="titleFx" class="netbg" aria-hidden="true"></canvas>
+  </section>
+
+  <section id="scr-map" class="scr">
+    <div class="bar"><button class="btn sm" data-go="title">◀ Back</button><b>Choose a case</b><span id="mapStars" class="pill gold">★ 0</span></div>
+    <div id="tierTabs" class="tabs"></div>
+    <div id="mapList" class="maplist"></div>
+  </section>
+
+  <section id="scr-brief" class="scr">
+    <div class="bar"><button class="btn sm" data-go="map">◀ Cases</button><b>Design briefing</b><span></span></div>
+    <div class="briefwrap">
+      <div class="brief"><div id="briefRao" class="raobox"></div><div><div id="briefHead"></div><div id="briefText" class="btext"></div></div></div>
+      <div class="side"><div id="briefThreats" class="chips"></div><div id="briefDefs" class="chips"></div><p id="briefInfo" class="dim"></p><button class="btn big go" id="bStart">Run the system ▶</button></div>
+    </div>
+  </section>
+
+  <section id="scr-battle" class="scr"></section>
+
+  <section id="scr-result" class="scr">
+    <div class="reswrap"><div id="resHead" class="reshead"></div><div id="resStory" class="story"></div><div id="resBtns" class="col"></div></div>
+  </section>
+
+  <section id="scr-codex" class="scr"><div class="bar"><button class="btn sm" data-go="title">◀ Back</button><b>Codex</b><span></span></div><div id="codexBody" class="body"></div></section>
+  <section id="scr-ach" class="scr"><div class="bar"><button class="btn sm" data-go="title">◀ Back</button><b>Achievements</b><span></span></div><div id="achBody" class="body"></div></section>
+  <section id="scr-stats" class="scr"><div class="bar"><button class="btn sm" data-go="title">◀ Back</button><b>Stats</b><span></span></div><div id="statsBody" class="body"></div></section>
+  <section id="scr-settings" class="scr"><div class="bar"><button class="btn sm" data-go="title">◀ Back</button><b>Settings</b><span></span></div><div id="setBody" class="body"></div></section>
+
+  <div id="crt" aria-hidden="true"></div>
+  <div id="modal" class="modal"><div id="modalBox" class="mbox"></div></div>
+</div>
+<script src="js/sd1.js"></script>
+<script src="js/sd2.js"></script>
+<script src="js/sd3.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
